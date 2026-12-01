@@ -17,7 +17,7 @@
 | [7](#semana-7--30102026) | 30/10/2026 | Convites diretos a testadores |
 | [8](#semana-8--06112026) | 06/11/2026 | 2º teste externo |
 | [9](#semana-9--13112026) | 13/11/2026 | **Marco 2**, 3º teste externo |
-| [10](#semana-10--20112026) | 20/11/2026 (em andamento) | Melhoria do `/docs` e rotas `/analises/clima`, `/analises/veiculos` e `/analises/regioes` |
+| [10](#semana-10--20112026) | 20/11/2026 | Melhoria do `/docs` e rotas `/analises/clima`, `/analises/veiculos` e `/analises/regioes` |
 | [11](#semana-11--27112026) | 27/11/2026 | **Marco 3** |
 | [12](#semana-12--04122026) | 04/12/2026 | **Socialização** |
 
@@ -211,7 +211,7 @@
 
 ## Semana 10 — 20/11/2026
 
-> Semana em andamento: o registro abaixo vai até 17/11 e será completado até o fim da semana.
+> Semana encerrada. Revisão documental em 01/12/2026: consolidados os registros disponíveis; contribuições e horas faltantes devem ser completadas pelos próprios integrantes, com evidências. Não foi identificado registro individual de Victor nesta semana.
 
 **Quem trabalhou e quanto:** Ayuri de Souza dos Reis — 4h; Felipe dos Reis Pena — 4h
 
@@ -235,9 +235,9 @@
 
 ## Semana 11 — 27/11/2026
 
-> Entrega do Marco 3. Registro parcial das atividades de 23/11/2026; complementar com resultados externos efetivamente obtidos até 27/11.
+> Entrega do Marco 3. Revisão documental em 01/12/2026: atividades e resultados de 23 a 27/11 consolidados nesta seção e nos complementos abaixo. Permanecem pendentes as horas e tarefas individuais ainda não registradas pelos demais integrantes.
 
-**Quem trabalhou e quanto:** Victor Cavalcante Pena — aproximadamente **5h em 23/11/2026** (2h já registradas na auditoria de evidências + cerca de 3h adicionais em interface, testes, documentação e preparação da avaliação externa, conforme estimativa do integrante). Registros dos demais integrantes pendentes de atualização individual.
+**Quem trabalhou e quanto:** Victor Cavalcante Pena — aproximadamente **5h40min** recuperados para a semana (23/11: 5h de auditoria, interface, testes e documentação, mais 5min de comunicação administrativa e 10min de revisão do protocolo; 27/11: 25min de fechamento e reteste). Há ainda estimativa retrospectiva de 45min de divulgação e acompanhamento do formulário, totalizando cerca de **6h25min estimados**, dos quais 5min são administrativos. Esses valores já integram a consolidação individual abaixo e não devem ser somados novamente. Felipe e Eduardo têm atividades descritas abaixo, mas horas não informadas; demais registros individuais pendentes de atualização pelos próprios integrantes.
 
 **O que foi feito:**
 
@@ -257,7 +257,7 @@
 
 **Evidência coletada:** PR #5 (`https://github.com/ayurireiscentraldedados/interface-grafica/pull/5`), commits e execução do GitHub Actions; código e testes de `/explorar`; documentação no repositório; formulário de avaliação (`https://docs.google.com/forms/d/e/1FAIpQLScYO5dqllE4L5dsXwMkozAsHMAAKx6R3SFJlDqfUKCRIJj8Kg/viewform`). Os links e o formulário **não substituem as respostas primárias de participantes**, que devem ser coletadas, preservadas em acesso restrito e anonimizadas antes da divulgação.
 
-**Pendências antes de 27/11:** arquivar a comprovação do deploy público, realizar testes reais da interface, obter pelo menos 3 evidências primárias de pessoas externas, identificar e implementar pelo menos 2 melhorias comprovadamente motivadas por feedback externo e registrar as evidências em `evidencias.csv`.
+**Pendências identificadas em 23/11 (situação atualizada nos complementos de 27/11 abaixo):** arquivar a comprovação do deploy público, realizar testes reais da interface, obter pelo menos 3 evidências primárias de pessoas externas, identificar e implementar pelo menos 2 melhorias comprovadamente motivadas por feedback externo e registrar as evidências em `evidencias.csv`.
 
 **Próxima semana:** Preparar a socialização, consolidar os resultados do Marco 3 e finalizar a autoavaliação individual.
 
@@ -274,6 +274,8 @@
 ---
 
 ### Verificação complementar — fechamento do Marco 3
+
+- **Devolutiva de 01/12/2026:** o professor confirmou a disponibilidade do produto, a aprovação dos 139 testes em máquina limpa e a adequação das 12 respostas anonimizadas e das duas mudanças vinculadas a comentários. A nota provisória da equipe foi 8,8; o registro do processo precisa ser completado nas semanas 10 e 11 pelos respectivos integrantes até 06/12 às 23h59. A confirmação do professor não substitui o reteste de usabilidade ou a comprovação das horas individuais.
 
 - Victor: publicação do fechamento em `cbbe7bc`, com nove arquivos alterados e 139 testes aprovados. Auditoria: sete registros, zero erros estruturais e três alertas referentes às evidências textuais antigas.
 - O teste inicial via urllib falhou por certificados locais; em nova execução informada pelo integrante com httpx, as cinco rotas retornaram 200. Reteste registrado em `evidencias/2026-11-27-verificacao-http-reteste.json`: 5/5 rotas HTTP 200. Não foi confirmada a presença de todos os quatro marcadores das correções no HTML público; verificar deploy e interação.

@@ -5,7 +5,7 @@
 - **Equipe:** Ayuri de Souza dos Reis; Victor Cavalcante Pena; Felipe dos Reis Pena; Eduardo Rodrigues Bezerra Loiola; Jorge Leão Salgado Neto.
 - **Trilha:** A — API pública de dados abertos.
 - **Produto:** [interface pública](https://api-seguranca-viaria-ce.onrender.com/explorar), [Swagger](https://api-seguranca-viaria-ce.onrender.com/docs) e [status](https://api-seguranca-viaria-ce.onrender.com/health).
-- **Referência versionada:** base `1cb47241be784f9975182aa2876252d08ee05280`; a revisão final é o commit que contém este arquivo na branch de entrega (consultar histórico Git).
+- **Referência versionada:** commit de base desta revisão documental `cf57b360a039cb5a8de1f168106fb3c0109b3481`; o commit que contém esta ficha é a revisão documental subsequente (consultar histórico Git). Após os registros dos colegas, atualizar a referência para a última versão de conteúdo consolidada.
 
 ## Campo 1 — O que funciona hoje
 
@@ -45,13 +45,17 @@ A devolutiva do Marco 2 exigiu comprovação de alcance além dos relatos escrit
 
 ## Campo 5 — Autopontuação proposta (a validar pela equipe)
 
+**Revisão de 01/12/2026:** a avaliação provisória do professor foi 8,8, com confirmação de disponibilidade, 139 testes aprovados em máquina limpa, 12 respostas anonimizadas e duas melhorias vinculadas aos comentários. A revisão abaixo é uma proposta conservadora de autopontuação, não a nota oficial nem garantia de 9,0. O registro individual dos colegas ainda está pendente.
+
 | Dimensão | n.a.? | Pts (0–2) | Justificativa |
 | --- | --- | ---: | --- |
-| D1 Qualidade técnica | não | 1 | Interface/API implementadas; 139 testes aprovados e 5/5 rotas HTTP 200 no reteste; deploy das correções ainda não comprovado. |
-| D2 Alcance e adequação ao público | não | 1 | Há respostas reais e melhorias vinculadas, mas não foi confirmada independência/retentativa. |
+| D1 Qualidade técnica | não | 2 | Produto no ar e 139 testes aprovados também em máquina limpa pelo professor; 5/5 rotas HTTP 200 no reteste. A versão exata das correções em produção ainda exige confirmação. |
+| D2 Alcance e adequação ao público | não | 2 | O professor reconheceu as 12 respostas anonimizadas e as duas mudanças vinculadas a comentários como evidência adequada; independência, unicidade e reteste permanecem limitações. |
 | D3 Documentação e reprodutibilidade | não | 2 | README, rotas, exemplos, dados, limitações e protocolo versionados. |
-| D4 Registro do processo | não | 1 | Diário e evidências atualizados; horas/atribuições adicionais e comprovações antigas ainda incompletas. |
+| D4 Registro do processo | não | 1 | Diário revisado nas semanas 10 e 11 e registros de Victor consolidados; faltam as contribuições individuais dos demais integrantes. Reavaliar após sua inclusão. |
 | D5 Autoavaliação e reflexão | não | 1 | Limitações e replanejamento explicitados; reflexões individuais ainda devem ser completadas. |
+
+**Soma proposta atual: 8/10 nos cinco critérios brutos (2 + 2 + 2 + 1 + 1), sujeita à validação da equipe e à rubrica do professor.**
 
 ## Checklist final
 
@@ -59,6 +63,6 @@ A devolutiva do Marco 2 exigiu comprovação de alcance além dos relatos escrit
 - [x] Rotas documentadas com exemplos e erros, observadas as limitações descritas.
 - [x] Disponibilidade pública: 5/5 rotas HTTP 200; confirmar marcadores das correções no deploy.
 - [x] Evidência quantitativa e qualitativa registradas (Forms anonimizado e logs históricos).
-- [x] Diário complementado, sem inventar horas.
+- [ ] Completar os registros individuais ainda faltantes nas semanas 10 e 11 (cada integrante registra sua própria tarefa e horas).
 - [ ] Confirmar independência e unicidade de participantes, retestar melhorias e registrar versão.
 - [ ] Finalizar autoavaliações individuais.
